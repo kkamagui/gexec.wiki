@@ -1,3 +1,6 @@
+modify (shorten, _get rid of unwanted entries_) the history list in the homedir file  ** ~/.gexec_history **
+***
+
 https://tracker.debian.org/pkg/gexec
 
 ***
